@@ -21,7 +21,7 @@ public class Task3
         }
         else
         {
-            System.out.println("Your in the Other Party");
+            System.out.println("You're in the Other Party");
         }
 
 
