@@ -3,6 +3,7 @@ public class Task1
 {
     public static void main(String[] args)
     {
+        System.out.println("");
         Scanner input = new Scanner(System.in);
         System.out.print("Please enter the cost of the item ");
         double theCost = input.nextDouble();

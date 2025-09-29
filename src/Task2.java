@@ -14,6 +14,7 @@ public class Task2
         {
             System.out.println("You entered an incorrect month value: " + birthMonth);
         }
+        System.out.println("");
 
 
     }

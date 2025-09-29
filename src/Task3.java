@@ -3,6 +3,7 @@ public class Task3
 {
     public static void main(String[] args)
     {
+        System.out.println("");
         Scanner input = new Scanner(System.in);
         System.out.print("What is your party affiliation? D, R, I, or O: ");
         String party = input.nextLine();

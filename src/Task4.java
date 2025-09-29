@@ -7,6 +7,8 @@ public class Task4 {
 
         if(age>=21){
             System.out.println("You get a wristband");
+            System.out.println("");
+
         }
     }
 }
